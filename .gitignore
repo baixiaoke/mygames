@@ -1,0 +1,60 @@
+# ===== IDE =====
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Node (Cocos Creator / Vue Admin) =====
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# ===== Cocos Creator =====
+library/
+local/
+temp/
+profiles/
+native/
+build/
+*.csproj
+*.sln
+
+# ===== Vue Admin =====
+dist/
+
+# ===== Java / Spring Boot =====
+target/
+*.class
+*.jar
+*.war
+!gradle/wrapper/gradle-wrapper.jar
+
+# ===== Maven =====
+.mvn/
+mvnw
+mvnw.cmd
+
+# ===== Environment =====
+.env
+.env.local
+.env.*.local
+*.env
+
+# ===== Logs =====
+logs/
+*.log
+
+# ===== Sensitive =====
+application-prod.yml
+*.pem
+*.key
+credentials.json

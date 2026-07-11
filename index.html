@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>时光杂货店</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="game-canvas"></canvas>
+    <canvas id="ui-canvas"></canvas>
+  </div>
+
+  <!-- JS loading order: config → data → entities → systems → canvas/input → ui → game → main -->
+  <script src="js/config.js"></script>
+  <script src="js/data/eras.js"></script>
+  <script src="js/data/items.js"></script>
+  <script src="js/data/customers.js"></script>
+  <script src="js/data/upgrades.js"></script>
+  <script src="js/data/collections.js"></script>
+  <script src="js/entities/store.js"></script>
+  <script src="js/entities/shelf.js"></script>
+  <script src="js/entities/customer.js"></script>
+  <script src="js/systems/economy.js"></script>
+  <script src="js/systems/progression.js"></script>
+  <script src="js/systems/spawner.js"></script>
+  <script src="js/systems/save.js"></script>
+  <script src="js/canvas.js"></script>
+  <script src="js/input.js"></script>
+  <script src="js/ui/notifications.js"></script>
+  <script src="js/ui/hud.js"></script>
+  <script src="js/ui/stockmenu.js"></script>
+  <script src="js/ui/upgrademenu.js"></script>
+  <script src="js/ui/collectionmenu.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

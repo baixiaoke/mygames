@@ -1,0 +1,77 @@
+// data/upgrades.js — Upgrade definitions
+const UPGRADE_DATA = [
+  {
+    id: 'shelf_capacity',
+    name: '货架扩容',
+    description: '每个货架多放2件商品',
+    maxLevel: 5,
+    baseCost: 150,
+    growthFactor: 1.6,
+    effect: { type: 'shelfCapacity', valuePerLevel: 2 },
+    eraRequired: 0,
+  },
+  {
+    id: 'store_rows',
+    name: '店面扩建（纵向）',
+    description: '增加1排货架空间',
+    maxLevel: 4,
+    baseCost: 500,
+    growthFactor: 1.8,
+    effect: { type: 'storeRows', valuePerLevel: 1 },
+    eraRequired: 0,
+  },
+  {
+    id: 'store_cols',
+    name: '店面扩建（横向）',
+    description: '增加1列货架空间',
+    maxLevel: 3,
+    baseCost: 800,
+    growthFactor: 1.8,
+    effect: { type: 'storeCols', valuePerLevel: 1 },
+    eraRequired: 1,
+  },
+  {
+    id: 'faster_checkout',
+    name: '快捷收银',
+    description: '收银速度提升15%',
+    maxLevel: 5,
+    baseCost: 200,
+    growthFactor: 1.5,
+    effect: { type: 'checkoutSpeed', valuePerLevel: 0.15 },
+    eraRequired: 0,
+  },
+  {
+    id: 'customer_patience',
+    name: '好客之道',
+    description: '顾客耐心增加10秒',
+    maxLevel: 3,
+    baseCost: 300,
+    growthFactor: 1.7,
+    effect: { type: 'patience', valuePerLevel: 10000 },
+    eraRequired: 0,
+  },
+  {
+    id: 'tip_chance',
+    name: '口碑营销',
+    description: '小费概率增加3%',
+    maxLevel: 4,
+    baseCost: 400,
+    growthFactor: 1.9,
+    effect: { type: 'tipChance', valuePerLevel: 0.03 },
+    eraRequired: 0,
+  },
+  {
+    id: 'decoration_neon',
+    name: '霓虹灯招牌',
+    description: '漂亮的门面装饰（外观）',
+    maxLevel: 1,
+    baseCost: 600,
+    growthFactor: 1.0,
+    effect: { type: 'decoration', valuePerLevel: 1 },
+    eraRequired: 1,
+  },
+];
+
+function getUpgradeCost(upgrade, level) {
+  return Math.round(upgrade.baseCost * Math.pow(upgrade.growthFactor, level));
+}
